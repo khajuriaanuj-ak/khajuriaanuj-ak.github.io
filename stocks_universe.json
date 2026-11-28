@@ -608,5 +608,15 @@
     "tailwindScore": 8.0,
     "baseReason": "Amplifying its product analytics leadership with AI agents for proactive insights and automated product development, solving critical enterprise pain points.",
     "expertStrategy": "Amplitude is uniquely positioned at the intersection of product analytics and AI-driven automation. By leveraging OpenAI models to create 'Wave,' a proactive product agent, Amplitude is transforming how companies identify opportunities, ship features, and measure impact. This strategy aligns perfectly with the enterprise demand for AI solutions that drive efficiency and innovation. As product teams seek to operationalize AI for competitive advantage, Amplitude's integrated platform offers a compelling value proposition, making it an attractive investment for exposure to applied AI in enterprise software."
+  },
+  {
+    "name": "Elastic N.V.",
+    "ticker": "ESTC",
+    "category": "infra",
+    "subCategory": "Enterprise AI Software",
+    "moatScore": 7.5,
+    "tailwindScore": 8.5,
+    "baseReason": "A leading data platform for enterprise search, observability, and security, increasingly integrating AI for vector search, semantic search, and advanced analytics crucial for RAG architectures and AI-driven insights.",
+    "expertStrategy": "Elastic is strategically positioned to benefit from the explosion of enterprise AI applications that require sophisticated data ingestion, real-time analytics, and retrieval augmented generation (RAG) capabilities. Its robust platform provides critical data infrastructure and AI-powered search for diverse enterprise use cases, from customer support to security operations."
   }
 ]
