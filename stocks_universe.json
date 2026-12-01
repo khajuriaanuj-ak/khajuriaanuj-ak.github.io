@@ -618,5 +618,15 @@
     "tailwindScore": 8.5,
     "baseReason": "A leading data platform for enterprise search, observability, and security, increasingly integrating AI for vector search, semantic search, and advanced analytics crucial for RAG architectures and AI-driven insights.",
     "expertStrategy": "Elastic is strategically positioned to benefit from the explosion of enterprise AI applications that require sophisticated data ingestion, real-time analytics, and retrieval augmented generation (RAG) capabilities. Its robust platform provides critical data infrastructure and AI-powered search for diverse enterprise use cases, from customer support to security operations."
+  },
+  {
+    "name": "HashiCorp, Inc.",
+    "ticker": "HCP",
+    "category": "infra",
+    "subCategory": "AI Infrastructure Automation/Deployment Tools",
+    "moatScore": 7.5,
+    "tailwindScore": 8.5,
+    "baseReason": "HashiCorp's Terraform is a leading infrastructure-as-code (IaC) solution, critical for automating the provisioning and management of cloud resources, including the complex infrastructure required for deploying and scaling AI workloads and agentic systems across multi-cloud environments.",
+    "expertStrategy": "Invest in HashiCorp as a foundational infrastructure player benefiting from the accelerating deployment of AI, particularly agentic systems, across hybrid and multi-cloud environments. Their Terraform platform provides essential automation and governance for the underlying compute, storage, and networking resources that power AI, ensuring they are indispensable to organizations scaling their AI initiatives. The recent AWS integration for agentic CX designer highlights their direct relevance to emerging AI deployment patterns."
   }
 ]
