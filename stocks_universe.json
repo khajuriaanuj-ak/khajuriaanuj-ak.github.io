@@ -628,5 +628,15 @@
     "tailwindScore": 8.5,
     "baseReason": "HashiCorp's Terraform is a leading infrastructure-as-code (IaC) solution, critical for automating the provisioning and management of cloud resources, including the complex infrastructure required for deploying and scaling AI workloads and agentic systems across multi-cloud environments.",
     "expertStrategy": "Invest in HashiCorp as a foundational infrastructure player benefiting from the accelerating deployment of AI, particularly agentic systems, across hybrid and multi-cloud environments. Their Terraform platform provides essential automation and governance for the underlying compute, storage, and networking resources that power AI, ensuring they are indispensable to organizations scaling their AI initiatives. The recent AWS integration for agentic CX designer highlights their direct relevance to emerging AI deployment patterns."
+  },
+  {
+    "name": "Bloom Energy Corporation",
+    "ticker": "BE",
+    "category": "infra",
+    "subCategory": "Data Center Power & Energy Solutions",
+    "moatScore": 7.5,
+    "tailwindScore": 9.5,
+    "baseReason": "Proprietary solid oxide fuel cell technology providing high-density, reliable on-site power generation crucial for massive AI constellations and edge data centers bypassing traditional grid bottlenecks.",
+    "expertStrategy": "Strong beneficiary of the secular power crunch in data centers, evidenced by massive deployment deals for satellite and next-gen AI constellations like SpaceX's Starmind."
   }
 ]
