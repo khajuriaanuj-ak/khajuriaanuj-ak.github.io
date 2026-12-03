@@ -1,6 +1,209 @@
 const DASHBOARD_DATA = {
-  "last_updated": "2026-12-02T11:30:52.311721+00:00",
+  "last_updated": "2026-12-03T15:31:41.186810+00:00",
   "updates": [
+    {
+      "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+      "link": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "description": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+      "provider": "Databricks",
+      "timestamp": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "A data-driven approach to AI governance",
+      "link": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
+      "description": "AI is now a resource every company has to manage, much like compute or energy. The...",
+      "provider": "Databricks",
+      "timestamp": "2026-12-03T13:42:40+00:00"
+    },
+    {
+      "title": "Incremental rewind with Spark Declarative Pipelines",
+      "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+      "description": "In data engineering, as in life, mistakes are inevitable. They can come from a variety...",
+      "provider": "Databricks",
+      "timestamp": "2026-12-02T21:40:00+00:00"
+    },
+    {
+      "title": "How we ship terabyte LLM models 50x faster",
+      "link": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "description": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and...",
+      "provider": "Databricks",
+      "timestamp": "2026-12-02T21:35:28+00:00"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+      "link": "https://azure.microsoft.com/updates?id=582395",
+      "description": "Shared capacity\nfor Azure Virtual Network routing appliance is now available in public\npreview, enabling customers to share provisioned network bandwidth across\nmultiple routing appliances within the same Azure region. Instead of reserving\ndedicated ...",
+      "provider": "Azure",
+      "timestamp": "2026-12-02T17:19:07+00:00"
+    },
+    {
+      "title": "Scaling oncology data extraction with Databricks",
+      "link": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+      "description": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
+      "provider": "Databricks",
+      "timestamp": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "description": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T16:31:02+00:00"
+    },
+    {
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "description": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from you...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T16:00:00+00:00"
+    },
+    {
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull r...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T16:00:00+00:00"
+    },
+    {
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "description": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. \nYou can now set up one agent for your whole AWS Organization from your management account or a deleg...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:24:00+00:00"
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent data...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. \nF...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "description": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "description": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. \nIt prioritizes recommendations based on your busin...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "description": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. \nFinding the root cause is only part of incident response. You still need to...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manag...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You s...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "description": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "description": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverabil...",
+      "provider": "AWS",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T01:05:00+00:00"
+    },
+    {
+      "title": "December 02, 2026",
+      "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "description": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-tr...",
+      "provider": "Google Cloud",
+      "timestamp": "2026-12-02T00:00:00-08:00"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-02T00:00:00+00:00"
+    },
     {
       "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
       "link": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
@@ -32687,86 +32890,78 @@ const DASHBOARD_DATA = {
   ],
   "trends": [
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date": "Dec 01, 2026",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "date": "Dec 03, 2026",
       "source": "TechCrunch AI",
-      "trend": "Hardware & Chips"
+      "trend": "AI Agents"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "date": "Dec 01, 2026",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "date": "Dec 03, 2026",
       "source": "TechCrunch AI",
       "trend": "General AI"
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "date": "Dec 01, 2026",
-      "source": "TechCrunch AI",
-      "trend": "Hardware & Chips"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "date": "Dec 01, 2026",
-      "source": "TechCrunch AI",
-      "trend": "Regulatory"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "date": "Dec 01, 2026",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "date": "Dec 03, 2026",
       "source": "TechCrunch AI",
       "trend": "General AI"
     },
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "date": "Dec 01, 2026",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "date": "Dec 02, 2026",
       "source": "TechCrunch AI",
-      "trend": "Regulatory"
+      "trend": "Hardware & Chips"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "date": "Dec 02, 2026",
+      "source": "TechCrunch AI",
+      "trend": "AI Agents"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "date": "Dec 02, 2026",
+      "source": "TechCrunch AI",
+      "trend": "AI Agents"
     }
   ],
   "sentiments": [
     {
-      "company": "NVIDIA",
-      "score": 97,
+      "company": "Databricks",
+      "score": 93,
       "status": "Bullish",
       "change": "▲ +1",
-      "reason": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances ...",
-      "mentions": 3
+      "reason": "One attempt isn't enough: Letting coding agents try again ch...",
+      "mentions": 5
     },
     {
-      "company": "Databricks",
-      "score": 90,
+      "company": "NVIDIA",
+      "score": 91,
       "status": "Bullish",
-      "change": "▼ -2",
-      "reason": "cellcentric gets more teams building dashboards with Databri...",
-      "mentions": 5
+      "change": "▬ Stable",
+      "reason": "Bernie Sanders declares AI a ‘national emergency’ and calls ...",
+      "mentions": 1
     },
     {
       "company": "Anthropic",
       "score": 88,
       "status": "Bullish",
       "change": "▬ Stable",
-      "reason": "Claude Managed Agents for Amazon Bedrock is now available in...",
+      "reason": "AWS AI Factories now bring Anthropic and OpenAI models to cu...",
       "mentions": 2
-    },
-    {
-      "company": "OpenAI",
-      "score": 88,
-      "status": "Bullish",
-      "change": "▲ +2",
-      "reason": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT...",
-      "mentions": 3
     },
     {
       "company": "Groq",
@@ -32777,20 +32972,12 @@ const DASHBOARD_DATA = {
       "mentions": 0
     },
     {
-      "company": "Microsoft",
-      "score": 84,
+      "company": "OpenAI",
+      "score": 82,
       "status": "Mixed",
       "change": "▲ +1",
-      "reason": "Introducing AWS Continuum for agents (Gated Preview)",
-      "mentions": 2
-    },
-    {
-      "company": "Google Cloud",
-      "score": 83,
-      "status": "Mixed",
-      "change": "▼ -2",
-      "reason": "Introducing AWS Continuum for agents (Gated Preview)",
-      "mentions": 2
+      "reason": "AWS AI Factories now bring Anthropic and OpenAI models to cu...",
+      "mentions": 10
     },
     {
       "company": "Snowflake",
@@ -32809,333 +32996,349 @@ const DASHBOARD_DATA = {
       "mentions": 0
     },
     {
-      "company": "Apple",
-      "score": 79,
+      "company": "Microsoft",
+      "score": 78,
+      "status": "Mixed",
+      "change": "▬ Stable",
+      "reason": "[In preview] Public Preview: Shared capacity in Azure Virtua...",
+      "mentions": 2
+    },
+    {
+      "company": "Google Cloud",
+      "score": 77,
       "status": "Mixed",
       "change": "▲ +2",
-      "reason": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in...",
+      "reason": "December 02, 2026",
+      "mentions": 2
+    },
+    {
+      "company": "Apple",
+      "score": 76,
+      "status": "Mixed",
+      "change": "▼ -1",
+      "reason": "The demand for frontier intelligence",
       "mentions": 2
     }
   ],
   "valuations": {
     "NVDA": {
       "name": "NVIDIA Corporation",
-      "price": 156.67,
-      "forwardPE": 9.43,
-      "trailingPE": 16.39,
-      "marketCap": 3783110426624,
+      "price": 149.4,
+      "forwardPE": 9.0,
+      "trailingPE": 16.05,
+      "marketCap": 3607441178624,
       "psRatio": null,
-      "dayChange": 2.7,
-      "rangePosition": 0.271,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.53,
+      "rangePosition": 0.209,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "GOOGL": {
       "name": "Alphabet Inc.",
-      "price": 299.98,
-      "forwardPE": 19.47,
-      "trailingPE": 15.56,
-      "marketCap": 3687892647936,
+      "price": 291.12,
+      "forwardPE": 19.03,
+      "trailingPE": 15.2,
+      "marketCap": 3579029225472,
       "psRatio": null,
-      "dayChange": 1.63,
-      "rangePosition": 0.255,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -0.17,
+      "rangePosition": 0.195,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "MSFT": {
       "name": "Microsoft Corporation",
-      "price": 475.46,
-      "forwardPE": 19.64,
-      "trailingPE": 24.82,
-      "marketCap": 3530858430464,
+      "price": 466.8,
+      "forwardPE": 19.27,
+      "trailingPE": 24.36,
+      "marketCap": 3466510467072,
       "psRatio": null,
-      "dayChange": -2.41,
-      "rangePosition": 0.601,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.04,
+      "rangePosition": 0.56,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AMZN": {
       "name": "Amazon.com, Inc.",
-      "price": 262.48,
-      "forwardPE": 24.02,
-      "trailingPE": 21.22,
-      "marketCap": 2838232563712,
+      "price": 257.84,
+      "forwardPE": 23.6,
+      "trailingPE": 20.84,
+      "marketCap": 2788059512832,
       "psRatio": null,
-      "dayChange": 1.45,
-      "rangePosition": 0.729,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.76,
+      "rangePosition": 0.678,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SNOW": {
       "name": "Snowflake Inc.",
-      "price": 299.72,
-      "forwardPE": 96.98,
+      "price": 283.38,
+      "forwardPE": 90.62,
       "trailingPE": null,
-      "marketCap": 105741213696,
+      "marketCap": 99976462336,
       "psRatio": null,
-      "dayChange": 2.92,
-      "rangePosition": 0.681,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -5.15,
+      "rangePosition": 0.62,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
-      "price": 378.32,
-      "forwardPE": 16.16,
-      "trailingPE": 23.67,
-      "marketCap": 1962146529280,
+      "price": 376.56,
+      "forwardPE": 16.08,
+      "trailingPE": 24.4,
+      "marketCap": 1953018281984,
       "psRatio": null,
-      "dayChange": 3.54,
-      "rangePosition": 0.486,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 1.61,
+      "rangePosition": 0.478,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AVGO": {
       "name": "Broadcom Inc.",
-      "price": 341.86,
-      "forwardPE": 17.68,
-      "trailingPE": 43.66,
-      "marketCap": 1631913115648,
+      "price": 340.0,
+      "forwardPE": 17.61,
+      "trailingPE": 41.21,
+      "marketCap": 1623034167296,
       "psRatio": null,
-      "dayChange": 5.41,
-      "rangePosition": 0.294,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -0.11,
+      "rangePosition": 0.286,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ASML": {
       "name": "ASML Holding N.V. - New York Re",
-      "price": 1332.5,
-      "forwardPE": 21.02,
-      "trailingPE": 32.79,
-      "marketCap": 513569128448,
+      "price": 1359.55,
+      "forwardPE": 21.25,
+      "trailingPE": 32.88,
+      "marketCap": 523992760320,
       "psRatio": null,
-      "dayChange": 1.24,
-      "rangePosition": 0.326,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 3.67,
+      "rangePosition": 0.353,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "VRT": {
       "name": "Vertiv Holdings, LLC",
-      "price": 202.65,
-      "forwardPE": 20.52,
-      "trailingPE": 37.88,
-      "marketCap": 78032494592,
+      "price": 207.55,
+      "forwardPE": 21.02,
+      "trailingPE": 38.79,
+      "marketCap": 79919292416,
       "psRatio": null,
-      "dayChange": 7.94,
-      "rangePosition": 0.236,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 2.26,
+      "rangePosition": 0.257,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ANET": {
       "name": "Arista Networks, Inc.",
-      "price": 195.71,
-      "forwardPE": 32.42,
-      "trailingPE": 49.3,
-      "marketCap": 247260479488,
+      "price": 199.11,
+      "forwardPE": 32.98,
+      "trailingPE": 53.38,
+      "marketCap": 251556052992,
       "psRatio": null,
-      "dayChange": 7.46,
-      "rangePosition": 0.787,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 0.12,
+      "rangePosition": 0.821,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "INTC": {
       "name": "Intel Corporation",
-      "price": 62.54,
-      "forwardPE": 34.97,
+      "price": 62.84,
+      "forwardPE": 35.14,
       "trailingPE": null,
-      "marketCap": 332400099328,
+      "marketCap": 333994590208,
       "psRatio": null,
-      "dayChange": 5.64,
-      "rangePosition": 0.257,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 3.87,
+      "rangePosition": 0.26,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "DELL": {
       "name": "Dell Technologies Inc.",
-      "price": 353.01,
-      "forwardPE": 10.22,
-      "trailingPE": 13.95,
-      "marketCap": 224448266240,
+      "price": 377.63,
+      "forwardPE": 12.32,
+      "trailingPE": 21.96,
+      "marketCap": 240101965824,
       "psRatio": null,
-      "dayChange": 7.49,
-      "rangePosition": 0.5,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 5.73,
+      "rangePosition": 0.551,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "HPE": {
       "name": "Hewlett Packard Enterprise Comp",
-      "price": 46.67,
-      "forwardPE": 7.82,
-      "trailingPE": 15.2,
-      "marketCap": 61417717760,
+      "price": 47.55,
+      "forwardPE": 8.0,
+      "trailingPE": 15.49,
+      "marketCap": 62575800320,
       "psRatio": null,
-      "dayChange": 4.52,
-      "rangePosition": 0.499,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 3.08,
+      "rangePosition": 0.516,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "META": {
       "name": "Meta Platforms, Inc.",
-      "price": 647.97,
-      "forwardPE": 18.16,
-      "trailingPE": 22.11,
-      "marketCap": 1656367480832,
+      "price": 629.25,
+      "forwardPE": 17.7,
+      "trailingPE": 20.76,
+      "marketCap": 1608514797568,
       "psRatio": null,
-      "dayChange": 2.29,
-      "rangePosition": 0.492,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.64,
+      "rangePosition": 0.42,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "IBM": {
       "name": "International Business Machines",
-      "price": 246.54,
-      "forwardPE": 18.62,
-      "trailingPE": 20.93,
-      "marketCap": 233010085888,
+      "price": 268.94,
+      "forwardPE": 20.31,
+      "trailingPE": 22.28,
+      "marketCap": 254185046016,
       "psRatio": null,
-      "dayChange": 0.53,
-      "rangePosition": 0.355,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 6.45,
+      "rangePosition": 0.523,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "DAVA": {
       "name": "Endava plc",
-      "price": 1.6,
-      "forwardPE": 1.86,
+      "price": 1.51,
+      "forwardPE": 1.76,
       "trailingPE": null,
-      "marketCap": 84548344,
+      "marketCap": 79824208,
       "psRatio": null,
-      "dayChange": -14.44,
-      "rangePosition": 0.099,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.27,
+      "rangePosition": 0.084,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AAPL": {
       "name": "Apple Inc.",
-      "price": 351.19,
-      "forwardPE": 33.22,
-      "trailingPE": 39.42,
-      "marketCap": 5103557279744,
+      "price": 346.24,
+      "forwardPE": 32.75,
+      "trailingPE": 38.56,
+      "marketCap": 5031622344704,
       "psRatio": null,
-      "dayChange": -0.79,
-      "rangePosition": 0.918,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.34,
+      "rangePosition": 0.876,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
-      "price": 180.55,
-      "forwardPE": 70.95,
-      "trailingPE": 127.15,
-      "marketCap": 435034783744,
+      "price": 183.21,
+      "forwardPE": 71.99,
+      "trailingPE": 122.96,
+      "marketCap": 441432014848,
       "psRatio": null,
-      "dayChange": 7.22,
-      "rangePosition": 0.696,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -0.35,
+      "rangePosition": 0.721,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "PANW": {
       "name": "Palo Alto Networks, Inc.",
-      "price": 397.57,
-      "forwardPE": 80.77,
-      "trailingPE": 709.95,
-      "marketCap": 326404964352,
+      "price": 467.29,
+      "forwardPE": 94.94,
+      "trailingPE": 819.81,
+      "marketCap": 383644663808,
       "psRatio": null,
-      "dayChange": -1.58,
-      "rangePosition": 0.881,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 15.5,
+      "rangePosition": 0.997,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "CRM": {
       "name": "Salesforce, Inc.",
-      "price": 194.49,
-      "forwardPE": 12.13,
-      "trailingPE": 17.7,
-      "marketCap": 160065273856,
+      "price": 173.13,
+      "forwardPE": 10.8,
+      "trailingPE": 15.84,
+      "marketCap": 142485995520,
       "psRatio": null,
-      "dayChange": 0.48,
-      "rangePosition": 0.392,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -10.0,
+      "rangePosition": 0.218,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ORCL": {
       "name": "Oracle Corporation",
-      "price": 109.23,
-      "forwardPE": 9.88,
-      "trailingPE": 17.31,
-      "marketCap": 340547272704,
+      "price": 105.4,
+      "forwardPE": 9.53,
+      "trailingPE": 16.52,
+      "marketCap": 328606416896,
       "psRatio": null,
-      "dayChange": -1.1,
-      "rangePosition": 0.066,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.67,
+      "rangePosition": 0.04,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AMD": {
       "name": "Advanced Micro Devices, Inc.",
-      "price": 463.7,
-      "forwardPE": 26.34,
-      "trailingPE": 99.08,
-      "marketCap": 767453954048,
+      "price": 477.88,
+      "forwardPE": 27.09,
+      "trailingPE": 102.11,
+      "marketCap": 790927704064,
       "psRatio": null,
-      "dayChange": 8.4,
-      "rangePosition": 0.586,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 4.4,
+      "rangePosition": 0.616,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "NTAP": {
       "name": "NetApp, Inc.",
-      "price": 179.74,
-      "forwardPE": 15.5,
-      "trailingPE": 23.87,
-      "marketCap": 35304353792,
+      "price": 171.9,
+      "forwardPE": 13.92,
+      "trailingPE": 21.93,
+      "marketCap": 33596424192,
       "psRatio": null,
-      "dayChange": 6.23,
-      "rangePosition": 0.585,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 2.59,
+      "rangePosition": 0.531,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ADBE": {
       "name": "Adobe Inc.",
-      "price": 223.14,
-      "forwardPE": 8.14,
-      "trailingPE": 12.64,
-      "marketCap": 86846087168,
+      "price": 216.78,
+      "forwardPE": 7.91,
+      "trailingPE": 12.1,
+      "marketCap": 84370776064,
       "psRatio": null,
-      "dayChange": -1.45,
-      "rangePosition": 0.191,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.71,
+      "rangePosition": 0.154,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "MU": {
       "name": "Micron Technology, Inc.",
-      "price": 731.58,
-      "forwardPE": 3.59,
-      "trailingPE": 9.29,
-      "marketCap": 830295244800,
+      "price": 758.14,
+      "forwardPE": 3.72,
+      "trailingPE": 10.2,
+      "marketCap": 860439183360,
       "psRatio": null,
-      "dayChange": 5.96,
-      "rangePosition": 0.493,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 5.37,
+      "rangePosition": 0.519,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "HPQ": {
       "name": "HP Inc.",
-      "price": 30.54,
-      "forwardPE": 9.06,
-      "trailingPE": 11.7,
-      "marketCap": 27540697088,
+      "price": 31.52,
+      "forwardPE": 9.35,
+      "trailingPE": 12.03,
+      "marketCap": 28424452096,
       "psRatio": null,
-      "dayChange": -0.39,
-      "rangePosition": 0.695,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -0.82,
+      "rangePosition": 0.748,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "NET": {
       "name": "Cloudflare, Inc.",
-      "price": 332.5,
-      "forwardPE": 178.45,
+      "price": 372.73,
+      "forwardPE": 200.03,
       "trailingPE": null,
-      "marketCap": 119165427712,
+      "marketCap": 133581758464,
       "psRatio": null,
-      "dayChange": 0.23,
-      "rangePosition": 0.821,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 12.95,
+      "rangePosition": 0.976,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "BABA": {
       "name": "Alibaba Group Holding Limited",
-      "price": 88.55,
-      "forwardPE": 9.68,
-      "trailingPE": 12.65,
-      "marketCap": 220289826816,
+      "price": 86.75,
+      "forwardPE": 9.48,
+      "trailingPE": 12.89,
+      "marketCap": 215811883008,
       "psRatio": null,
-      "dayChange": 0.59,
-      "rangePosition": 0.076,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.69,
+      "rangePosition": 0.058,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SKHY": {
       "name": "SK hynix Inc.",
-      "price": 133.98,
-      "forwardPE": 3.31,
-      "trailingPE": 7.05,
-      "marketCap": 944791158784,
+      "price": 138.65,
+      "forwardPE": 3.43,
+      "trailingPE": 7.67,
+      "marketCap": 977722736640,
       "psRatio": null,
-      "dayChange": 5.12,
-      "rangePosition": 0.327,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 5.53,
+      "rangePosition": 0.375,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SSNLF": {
       "name": "SAMSUNG ELECTRONICS CO",
@@ -33146,271 +33349,271 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 1.0,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SAP": {
       "name": "SAP  SE",
-      "price": 205.54,
-      "forwardPE": 21.62,
-      "trailingPE": 25.1,
-      "marketCap": 237235142656,
+      "price": 200.69,
+      "forwardPE": 21.06,
+      "trailingPE": 24.99,
+      "marketCap": 231637254144,
       "psRatio": null,
-      "dayChange": -0.77,
-      "rangePosition": 0.546,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.31,
+      "rangePosition": 0.502,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "BIDU": {
       "name": "Baidu, Inc.",
-      "price": 65.47,
-      "forwardPE": 11.39,
-      "trailingPE": 19.78,
-      "marketCap": 22261458944,
+      "price": 65.08,
+      "forwardPE": 11.32,
+      "trailingPE": 19.96,
+      "marketCap": 22128850944,
       "psRatio": null,
-      "dayChange": 1.44,
-      "rangePosition": 0.051,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.48,
+      "rangePosition": 0.047,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "RBLX": {
       "name": "Roblox Corporation",
-      "price": 58.03,
-      "forwardPE": -45.46,
+      "price": 57.05,
+      "forwardPE": -44.79,
       "trailingPE": null,
-      "marketCap": 41532846080,
+      "marketCap": 40831447040,
       "psRatio": null,
-      "dayChange": 2.36,
-      "rangePosition": 0.365,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.59,
+      "rangePosition": 0.351,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "DASH": {
       "name": "DoorDash, Inc.",
-      "price": 169.16,
-      "forwardPE": 22.18,
-      "trailingPE": 69.9,
-      "marketCap": 73749757952,
+      "price": 173.32,
+      "forwardPE": 22.73,
+      "trailingPE": 71.92,
+      "marketCap": 75563417600,
       "psRatio": null,
-      "dayChange": 0.62,
-      "rangePosition": 0.27,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.35,
+      "rangePosition": 0.314,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "U": {
       "name": "Unity Software Inc.",
-      "price": 53.61,
-      "forwardPE": 20.26,
+      "price": 49.71,
+      "forwardPE": 18.79,
       "trailingPE": null,
-      "marketCap": 23793657856,
+      "marketCap": 22062725120,
       "psRatio": null,
-      "dayChange": 4.46,
-      "rangePosition": 0.983,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -6.31,
+      "rangePosition": 0.878,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ETN": {
       "name": "Eaton Corporation, PLC",
-      "price": 351.36,
-      "forwardPE": 21.3,
-      "trailingPE": 33.02,
-      "marketCap": 136503353344,
+      "price": 359.02,
+      "forwardPE": 21.77,
+      "trailingPE": 35.87,
+      "marketCap": 139479318528,
       "psRatio": null,
-      "dayChange": 6.32,
-      "rangePosition": 0.283,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 1.96,
+      "rangePosition": 0.326,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "CTSH": {
       "name": "Cognizant Technology Solutions ",
-      "price": 62.7,
-      "forwardPE": 9.99,
-      "trailingPE": 11.44,
-      "marketCap": 28028809216,
+      "price": 64.27,
+      "forwardPE": 10.24,
+      "trailingPE": 11.73,
+      "marketCap": 28729528320,
       "psRatio": null,
-      "dayChange": -1.09,
-      "rangePosition": 0.513,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 0.61,
+      "rangePosition": 0.544,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "CDNS": {
       "name": "Cadence Design Systems, Inc.",
-      "price": 312.13,
-      "forwardPE": 31.7,
-      "trailingPE": 60.96,
-      "marketCap": 85641920512,
+      "price": 307.41,
+      "forwardPE": 31.22,
+      "trailingPE": 61.12,
+      "marketCap": 84346855424,
       "psRatio": null,
-      "dayChange": 1.7,
-      "rangePosition": 0.321,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 0.1,
+      "rangePosition": 0.29,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SNPS": {
       "name": "Synopsys, Inc.",
-      "price": 435.92,
-      "forwardPE": 23.3,
-      "trailingPE": 75.55,
-      "marketCap": 83538247680,
+      "price": 427.97,
+      "forwardPE": 22.88,
+      "trailingPE": 75.61,
+      "marketCap": 82014732288,
       "psRatio": null,
-      "dayChange": 2.0,
-      "rangePosition": 0.415,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 0.15,
+      "rangePosition": 0.37,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "RNG": {
       "name": "Ringcentral, Inc.",
-      "price": 70.4,
-      "forwardPE": 12.72,
-      "trailingPE": 9.19,
-      "marketCap": 5935910400,
+      "price": 72.95,
+      "forwardPE": 13.18,
+      "trailingPE": 9.6,
+      "marketCap": 6151340032,
       "psRatio": null,
-      "dayChange": 0.8,
-      "rangePosition": 0.625,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.45,
+      "rangePosition": 0.66,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "WDC": {
       "name": "Western Digital Corporation",
-      "price": 337.22,
-      "forwardPE": 8.5,
-      "trailingPE": 11.31,
-      "marketCap": 126229291008,
+      "price": 332.62,
+      "forwardPE": 8.38,
+      "trailingPE": 11.7,
+      "marketCap": 124507406336,
       "psRatio": null,
-      "dayChange": 4.85,
-      "rangePosition": 0.287,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 2.92,
+      "rangePosition": 0.278,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "TEAM": {
       "name": "Atlassian Corporation",
-      "price": 146.13,
-      "forwardPE": 21.82,
-      "trailingPE": 442.82,
-      "marketCap": 36803276800,
+      "price": 138.36,
+      "forwardPE": 20.66,
+      "trailingPE": 419.27,
+      "marketCap": 34846375936,
       "psRatio": null,
-      "dayChange": 0.79,
-      "rangePosition": 0.518,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -4.43,
+      "rangePosition": 0.473,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ACN": {
       "name": "Accenture plc",
-      "price": 227.66,
-      "forwardPE": 14.33,
-      "trailingPE": 17.58,
-      "marketCap": 134487293952,
+      "price": 239.56,
+      "forwardPE": 15.09,
+      "trailingPE": 17.89,
+      "marketCap": 141517062144,
       "psRatio": null,
-      "dayChange": -4.49,
-      "rangePosition": 0.633,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 1.75,
+      "rangePosition": 0.702,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "UBER": {
       "name": "Uber Technologies, Inc.",
-      "price": 65.96,
-      "forwardPE": 14.96,
-      "trailingPE": 38.8,
-      "marketCap": 134683598848,
+      "price": 64.22,
+      "forwardPE": 14.58,
+      "trailingPE": 37.78,
+      "marketCap": 131130695680,
       "psRatio": null,
-      "dayChange": 0.18,
-      "rangePosition": 0.091,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.89,
+      "rangePosition": 0.032,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "HUBS": {
       "name": "HubSpot, Inc.",
-      "price": 200.07,
-      "forwardPE": 11.93,
-      "trailingPE": 48.09,
-      "marketCap": 9770711040,
+      "price": 186.6,
+      "forwardPE": 11.13,
+      "trailingPE": 45.07,
+      "marketCap": 9112884224,
       "psRatio": null,
-      "dayChange": 0.54,
-      "rangePosition": 0.128,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -7.52,
+      "rangePosition": 0.072,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SHOP": {
       "name": "Shopify Inc.",
-      "price": 140.88,
-      "forwardPE": 57.26,
-      "trailingPE": 83.86,
-      "marketCap": 181245231104,
+      "price": 139.0,
+      "forwardPE": 56.48,
+      "trailingPE": 85.27,
+      "marketCap": 178820120576,
       "psRatio": null,
-      "dayChange": 2.94,
-      "rangePosition": 0.54,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.5,
+      "rangePosition": 0.518,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "PINS": {
       "name": "Pinterest, Inc.",
-      "price": 21.29,
-      "forwardPE": 9.39,
-      "trailingPE": 85.16,
-      "marketCap": 12209982464,
+      "price": 21.34,
+      "forwardPE": 9.41,
+      "trailingPE": 88.9,
+      "marketCap": 12235789312,
       "psRatio": null,
-      "dayChange": 6.08,
-      "rangePosition": 0.528,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -0.4,
+      "rangePosition": 0.531,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ZD": {
       "name": "Ziff Davis, Inc.",
-      "price": 50.04,
-      "forwardPE": 8.51,
+      "price": 50.97,
+      "forwardPE": 8.66,
       "trailingPE": null,
-      "marketCap": 1656438144,
+      "marketCap": 1687057664,
       "psRatio": null,
-      "dayChange": 0.16,
-      "rangePosition": 0.725,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 0.21,
+      "rangePosition": 0.75,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AKAM": {
       "name": "Akamai Technologies, Inc.",
-      "price": 96.5,
-      "forwardPE": 13.97,
-      "trailingPE": 36.55,
-      "marketCap": 13918114816,
+      "price": 103.92,
+      "forwardPE": 15.04,
+      "trailingPE": 40.44,
+      "marketCap": 14988295168,
       "psRatio": null,
-      "dayChange": 2.55,
-      "rangePosition": 0.217,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 9.42,
+      "rangePosition": 0.301,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "MDB": {
       "name": "MongoDB, Inc.",
-      "price": 336.0,
-      "forwardPE": 41.31,
-      "trailingPE": 454.05,
-      "marketCap": 27066931200,
+      "price": 262.87,
+      "forwardPE": 32.18,
+      "trailingPE": 176.42,
+      "marketCap": 21163386880,
       "psRatio": null,
-      "dayChange": 2.47,
-      "rangePosition": 0.467,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.96,
+      "rangePosition": 0.183,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "WDAY": {
       "name": "Workday, Inc.",
-      "price": 173.2,
-      "forwardPE": 13.17,
-      "trailingPE": 35.06,
-      "marketCap": 41221599232,
+      "price": 166.97,
+      "forwardPE": 12.61,
+      "trailingPE": 34.01,
+      "marketCap": 39737667584,
       "psRatio": null,
-      "dayChange": -2.48,
-      "rangePosition": 0.536,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -5.21,
+      "rangePosition": 0.483,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ASAN": {
       "name": "Asana, Inc.",
-      "price": 9.63,
-      "forwardPE": 21.18,
+      "price": 8.62,
+      "forwardPE": 18.52,
       "trailingPE": null,
-      "marketCap": 2204982272,
+      "marketCap": 1995138048,
       "psRatio": null,
-      "dayChange": 1.37,
-      "rangePosition": 0.429,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -4.75,
+      "rangePosition": 0.327,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ZS": {
       "name": "Zscaler, Inc.",
-      "price": 257.89,
-      "forwardPE": 45.79,
+      "price": 301.11,
+      "forwardPE": 52.96,
       "trailingPE": null,
-      "marketCap": 42327080960,
+      "marketCap": 49419886592,
       "psRatio": null,
-      "dayChange": -0.99,
-      "rangePosition": 0.935,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 13.65,
+      "rangePosition": 0.982,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "CRWD": {
       "name": "CrowdStrike Holdings, Inc.",
-      "price": 232.97,
-      "forwardPE": 140.57,
-      "trailingPE": 1941.42,
-      "marketCap": 240098082816,
+      "price": 270.89,
+      "forwardPE": 163.44,
+      "trailingPE": 2257.42,
+      "marketCap": 279178313728,
       "psRatio": null,
-      "dayChange": -0.96,
-      "rangePosition": 0.732,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 13.23,
+      "rangePosition": 0.92,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "SQ": {
       "name": "SQ",
@@ -33421,73 +33624,73 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 0.5,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "OPRA": {
       "name": "Opera Limited",
-      "price": 13.85,
-      "forwardPE": 8.66,
-      "trailingPE": 8.99,
-      "marketCap": 1204265600,
+      "price": 13.45,
+      "forwardPE": 8.41,
+      "trailingPE": 9.02,
+      "marketCap": 1169050624,
       "psRatio": null,
-      "dayChange": -0.07,
-      "rangePosition": 0.236,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.36,
+      "rangePosition": 0.191,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "PCOR": {
       "name": "Procore Technologies, Inc.",
-      "price": 79.71,
-      "forwardPE": 31.64,
+      "price": 78.69,
+      "forwardPE": 31.23,
       "trailingPE": null,
-      "marketCap": 11924517888,
+      "marketCap": 11772675072,
       "psRatio": null,
-      "dayChange": 5.63,
-      "rangePosition": 0.998,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.47,
+      "rangePosition": 0.951,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "EQIX": {
       "name": "Equinix, Inc.",
-      "price": 1009.92,
-      "forwardPE": 48.8,
-      "trailingPE": 60.66,
-      "marketCap": 99970285568,
+      "price": 1022.57,
+      "forwardPE": 49.41,
+      "trailingPE": 61.42,
+      "marketCap": 101222490112,
       "psRatio": null,
-      "dayChange": 2.71,
-      "rangePosition": 0.709,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 1.23,
+      "rangePosition": 0.74,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "CSCO": {
       "name": "Cisco Systems, Inc.",
-      "price": 101.68,
-      "forwardPE": 16.81,
-      "trailingPE": 26.07,
-      "marketCap": 400868114432,
+      "price": 108.3,
+      "forwardPE": 17.88,
+      "trailingPE": 28.8,
+      "marketCap": 426947411968,
       "psRatio": null,
-      "dayChange": 3.62,
-      "rangePosition": 0.502,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 6.76,
+      "rangePosition": 0.617,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "AMPL": {
       "name": "Amplitude, Inc.",
-      "price": 19.41,
-      "forwardPE": 115.75,
+      "price": 19.11,
+      "forwardPE": 113.96,
       "trailingPE": null,
-      "marketCap": 2474735104,
+      "marketCap": 2436485888,
       "psRatio": null,
-      "dayChange": 10.91,
-      "rangePosition": 0.996,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -2.45,
+      "rangePosition": 0.956,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "ESTC": {
       "name": "Elastic N.V.",
-      "price": 83.23,
-      "forwardPE": 20.9,
-      "trailingPE": 20.6,
-      "marketCap": 8797352960,
+      "price": 79.47,
+      "forwardPE": 19.96,
+      "trailingPE": 19.97,
+      "marketCap": 8399394816,
       "psRatio": null,
-      "dayChange": -2.05,
-      "rangePosition": 0.624,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": -1.25,
+      "rangePosition": 0.567,
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "HCP": {
       "name": "HCP",
@@ -33498,18 +33701,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 0.5,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "fetchedAt": "2026-12-03 03:31 PM"
     },
     "BE": {
       "name": "Bloom Energy Corporation",
-      "price": 227.22,
-      "forwardPE": 42.44,
-      "trailingPE": 129.1,
-      "marketCap": 67179118592,
+      "price": 230.22,
+      "forwardPE": 43.0,
+      "trailingPE": 139.52,
+      "marketCap": 68064608256,
       "psRatio": null,
-      "dayChange": 18.09,
-      "rangePosition": 0.55,
-      "fetchedAt": "2026-12-02 11:30 AM"
+      "dayChange": 1.96,
+      "rangePosition": 0.561,
+      "fetchedAt": "2026-12-03 03:31 PM"
     }
   },
   "stocks_universe": [

@@ -32681,5 +32681,208 @@
     "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
     "provider": "OpenAI",
     "timestamp": "2026-12-01T16:30:00+00:00"
+  },
+  {
+    "title": "AWS helps agents do more with your data",
+    "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "description": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T16:31:02+00:00"
+  },
+  {
+    "title": "AWS Ops Agent code change risk analysis is now generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+    "description": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from you...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T16:00:00+00:00"
+  },
+  {
+    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+    "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull r...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T16:00:00+00:00"
+  },
+  {
+    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+    "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T12:00:00+00:00"
+  },
+  {
+    "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+    "description": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. \nYou can now set up one agent for your whole AWS Organization from your management account or a deleg...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:24:00+00:00"
+  },
+  {
+    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+    "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent data...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+    "description": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. \nF...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+    "description": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Ops Agent integrates with Well-Architected optimization",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+    "description": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. \nIt prioritizes recommendations based on your busin...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+    "description": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. \nFinding the root cause is only part of incident response. You still need to...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+    "description": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manag...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+    "description": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You s...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "description": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+    "description": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverabil...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "December 02, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
+    "description": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-tr...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-02T00:00:00-08:00"
+  },
+  {
+    "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+    "link": "https://azure.microsoft.com/updates?id=582395",
+    "description": "Shared capacity\nfor Azure Virtual Network routing appliance is now available in public\npreview, enabling customers to share provisioned network bandwidth across\nmultiple routing appliances within the same Azure region. Instead of reserving\ndedicated ...",
+    "provider": "Azure",
+    "timestamp": "2026-12-02T17:19:07+00:00"
+  },
+  {
+    "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+    "link": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+    "description": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "title": "A data-driven approach to AI governance",
+    "link": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
+    "description": "AI is now a resource every company has to manage, much like compute or energy. The...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T13:42:40+00:00"
+  },
+  {
+    "title": "Incremental rewind with Spark Declarative Pipelines",
+    "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+    "description": "In data engineering, as in life, mistakes are inevitable. They can come from a variety...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-02T21:40:00+00:00"
+  },
+  {
+    "title": "How we ship terabyte LLM models 50x faster",
+    "link": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+    "description": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-02T21:35:28+00:00"
+  },
+  {
+    "title": "Scaling oncology data extraction with Databricks",
+    "link": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+    "description": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-02T17:00:00+00:00"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T20:00:00+00:00"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T20:00:00+00:00"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T01:05:00+00:00"
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "title": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-02T00:00:00+00:00"
   }
 ]
