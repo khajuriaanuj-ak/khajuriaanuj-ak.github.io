@@ -32884,5 +32884,117 @@
     "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
     "provider": "OpenAI",
     "timestamp": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+    "description": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T15:00:00+00:00"
+  },
+  {
+    "title": "AWS CodeDeploy agent now supports macOS",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+    "description": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute se...",
+    "provider": "AWS",
+    "timestamp": "2026-12-02T08:00:00+00:00"
+  },
+  {
+    "title": "December 03, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
+    "description": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigr...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-03T00:00:00-08:00"
+  },
+  {
+    "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+    "link": "https://azure.microsoft.com/updates?id=582734",
+    "description": "Azure Application Gateway now\nlets you disable gateway-identifying information in the Server HTTP response\nheader and default error pages. This capability gives customers\ngreater control over the infrastructure details exposed to clients, helping\nali...",
+    "provider": "Azure",
+    "timestamp": "2026-12-03T19:21:32+00:00"
+  },
+  {
+    "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+    "link": "https://azure.microsoft.com/updates?id=582683",
+    "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running...",
+    "provider": "Azure",
+    "timestamp": "2026-12-03T17:00:34+00:00"
+  },
+  {
+    "title": "Fair and adaptive admission control for multi-tenant systems",
+    "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+    "description": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-04T21:20:00+00:00"
+  },
+  {
+    "title": "How to read Unity Catalog Iceberg tables on GCP",
+    "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+    "description": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-04T18:10:00+00:00"
+  },
+  {
+    "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+    "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+    "description": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-04T18:00:00+00:00"
+  },
+  {
+    "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+    "link": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+    "description": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T23:47:00+00:00"
+  },
+  {
+    "title": "Beyond the semantic model: composable metrics for AI agents",
+    "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+    "description": "Traditional semantic models bring together the tables, relationships, and metrics...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T21:17:56+00:00"
+  },
+  {
+    "title": "Build end-to-end ML workflows with Genie Code",
+    "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+    "description": "Building a machine learning model is only one part of putting ML into production....",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T19:20:07+00:00"
+  },
+  {
+    "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+    "link": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+    "description": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T17:00:00+00:00"
+  },
+  {
+    "title": "Efficient column updates: add and update columns 10x faster",
+    "link": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+    "description": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-03T14:54:50+00:00"
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-04T16:00:00+00:00"
+  },
+  {
+    "title": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-03T08:00:00+00:00"
   }
 ]
