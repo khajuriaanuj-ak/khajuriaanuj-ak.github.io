@@ -1,6 +1,27 @@
 const DASHBOARD_DATA = {
-  "last_updated": "2026-12-04T21:18:28.660886+00:00",
+  "last_updated": "2026-12-05T21:03:31.232190+00:00",
   "updates": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "description": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across ...",
+      "provider": "AWS",
+      "timestamp": "2026-12-04T22:55:00+00:00"
+    },
+    {
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "description": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get...",
+      "provider": "AWS",
+      "timestamp": "2026-12-04T21:43:00+00:00"
+    },
     {
       "title": "Fair and adaptive admission control for multi-tenant systems",
       "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
@@ -28,6 +49,13 @@ const DASHBOARD_DATA = {
       "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "provider": "OpenAI",
       "timestamp": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "provider": "OpenAI",
+      "timestamp": "2026-12-04T00:00:00+00:00"
     },
     {
       "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
@@ -33002,86 +33030,70 @@ const DASHBOARD_DATA = {
   ],
   "trends": [
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "date": "Dec 04, 2026",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date": "Dec 05, 2026",
       "source": "TechCrunch AI",
       "trend": "Research Breakthrough"
     },
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "date": "Dec 04, 2026",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "date": "Dec 05, 2026",
+      "source": "TechCrunch AI",
+      "trend": "General AI"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "date": "Dec 05, 2026",
       "source": "TechCrunch AI",
       "trend": "Hardware & Chips"
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "date": "Dec 04, 2026",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "date": "Dec 05, 2026",
       "source": "TechCrunch AI",
-      "trend": "AI Agents"
+      "trend": "Hardware & Chips"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "date": "Dec 04, 2026",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "date": "Dec 05, 2026",
       "source": "TechCrunch AI",
-      "trend": "Regulatory"
+      "trend": "General AI"
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
       "date": "Dec 04, 2026",
-      "source": "TechCrunch AI",
-      "trend": "Regulatory"
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "date": "Dec 03, 2026",
       "source": "TechCrunch AI",
       "trend": "Hardware & Chips"
     }
   ],
   "sentiments": [
     {
+      "company": "NVIDIA",
+      "score": 91,
+      "status": "Bullish",
+      "change": "▬ Stable",
+      "reason": "Jensen Huang does not recall",
+      "mentions": 2
+    },
+    {
       "company": "Anthropic",
       "score": 88,
       "status": "Bullish",
       "change": "▬ Stable",
-      "reason": "Consistent solid market indexing",
-      "mentions": 0
-    },
-    {
-      "company": "NVIDIA",
-      "score": 88,
-      "status": "Bullish",
-      "change": "▲ +2",
-      "reason": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "reason": "Joint statement from OpenAI and Anthropic on recent advances...",
       "mentions": 2
-    },
-    {
-      "company": "Google Cloud",
-      "score": 86,
-      "status": "Bullish",
-      "change": "▲ +1",
-      "reason": "December 03, 2026",
-      "mentions": 3
-    },
-    {
-      "company": "OpenAI",
-      "score": 85,
-      "status": "Bullish",
-      "change": "▼ -1",
-      "reason": "Expanding AI access for California’s public servants",
-      "mentions": 4
     },
     {
       "company": "Groq",
@@ -33092,12 +33104,20 @@ const DASHBOARD_DATA = {
       "mentions": 0
     },
     {
-      "company": "Microsoft",
+      "company": "Databricks",
       "score": 84,
       "status": "Mixed",
+      "change": "▬ Stable",
+      "reason": "Consistent solid market indexing",
+      "mentions": 0
+    },
+    {
+      "company": "OpenAI",
+      "score": 82,
+      "status": "Mixed",
       "change": "▲ +1",
-      "reason": "[Launched] Generally Available: Configure server information...",
-      "mentions": 3
+      "reason": "Joint statement from OpenAI and Anthropic on recent advances...",
+      "mentions": 4
     },
     {
       "company": "Snowflake",
@@ -33108,20 +33128,28 @@ const DASHBOARD_DATA = {
       "mentions": 0
     },
     {
+      "company": "Google Cloud",
+      "score": 80,
+      "status": "Mixed",
+      "change": "▬ Stable",
+      "reason": "Consistent solid market indexing",
+      "mentions": 0
+    },
+    {
       "company": "Meta",
       "score": 79,
       "status": "Mixed",
-      "change": "▲ +1",
-      "reason": "How to read Unity Catalog Iceberg tables on GCP",
-      "mentions": 1
+      "change": "▬ Stable",
+      "reason": "Consistent solid market indexing",
+      "mentions": 0
     },
     {
-      "company": "Databricks",
+      "company": "Microsoft",
       "score": 78,
       "status": "Mixed",
-      "change": "▲ +1",
-      "reason": "Fair and adaptive admission control for multi-tenant systems",
-      "mentions": 8
+      "change": "▬ Stable",
+      "reason": "Consistent solid market indexing",
+      "mentions": 0
     },
     {
       "company": "Apple",
@@ -33142,7 +33170,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -7.81,
       "rangePosition": 0.12,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "GOOGL": {
       "name": "Alphabet Inc.",
@@ -33153,7 +33181,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -2.17,
       "rangePosition": 0.155,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "MSFT": {
       "name": "Microsoft Corporation",
@@ -33164,7 +33192,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -3.66,
       "rangePosition": 0.48,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AMZN": {
       "name": "Amazon.com, Inc.",
@@ -33175,7 +33203,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.65,
       "rangePosition": 0.642,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SNOW": {
       "name": "Snowflake Inc.",
@@ -33186,7 +33214,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 3.38,
       "rangePosition": 0.657,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
@@ -33197,7 +33225,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -4.69,
       "rangePosition": 0.392,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AVGO": {
       "name": "Broadcom Inc.",
@@ -33208,7 +33236,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -7.82,
       "rangePosition": 0.181,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ASML": {
       "name": "ASML Holding N.V. - New York Re",
@@ -33219,7 +33247,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -3.28,
       "rangePosition": 0.317,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "VRT": {
       "name": "Vertiv Holdings, LLC",
@@ -33230,7 +33258,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -6.81,
       "rangePosition": 0.188,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ANET": {
       "name": "Arista Networks, Inc.",
@@ -33241,7 +33269,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -2.54,
       "rangePosition": 0.791,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "INTC": {
       "name": "Intel Corporation",
@@ -33252,7 +33280,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -7.22,
       "rangePosition": 0.219,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "DELL": {
       "name": "Dell Technologies Inc.",
@@ -33263,7 +33291,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -5.59,
       "rangePosition": 0.505,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "HPE": {
       "name": "Hewlett Packard Enterprise Comp",
@@ -33274,7 +33302,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -3.73,
       "rangePosition": 0.491,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "META": {
       "name": "Meta Platforms, Inc.",
@@ -33285,18 +33313,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.29,
       "rangePosition": 0.406,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "IBM": {
       "name": "International Business Machines",
       "price": 270.61,
       "forwardPE": 20.43,
-      "trailingPE": 21.24,
+      "trailingPE": 23.09,
       "marketCap": 255759138816,
       "psRatio": null,
       "dayChange": -1.48,
       "rangePosition": 0.536,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "DAVA": {
       "name": "Endava plc",
@@ -33307,7 +33335,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 1.42,
       "rangePosition": 0.071,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AAPL": {
       "name": "Apple Inc.",
@@ -33318,7 +33346,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.28,
       "rangePosition": 0.873,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
@@ -33329,7 +33357,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -2.12,
       "rangePosition": 0.671,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "PANW": {
       "name": "Palo Alto Networks, Inc.",
@@ -33340,7 +33368,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 1.02,
       "rangePosition": 0.977,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "CRM": {
       "name": "Salesforce, Inc.",
@@ -33351,7 +33379,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.45,
       "rangePosition": 0.276,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ORCL": {
       "name": "Oracle Corporation",
@@ -33362,7 +33390,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -9.44,
       "rangePosition": 0.006,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AMD": {
       "name": "Advanced Micro Devices, Inc.",
@@ -33373,7 +33401,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -8.02,
       "rangePosition": 0.559,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "NTAP": {
       "name": "NetApp, Inc.",
@@ -33384,7 +33412,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.58,
       "rangePosition": 0.535,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ADBE": {
       "name": "Adobe Inc.",
@@ -33395,7 +33423,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0.36,
       "rangePosition": 0.165,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "MU": {
       "name": "Micron Technology, Inc.",
@@ -33406,7 +33434,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -4.47,
       "rangePosition": 0.489,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "HPQ": {
       "name": "HP Inc.",
@@ -33417,7 +33445,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.13,
       "rangePosition": 0.747,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "NET": {
       "name": "Cloudflare, Inc.",
@@ -33428,18 +33456,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 2.77,
       "rangePosition": 0.978,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "BABA": {
       "name": "Alibaba Group Holding Limited",
       "price": 85.38,
       "forwardPE": 9.33,
       "trailingPE": 12.82,
-      "marketCap": 212403666944,
+      "marketCap": 212555218944,
       "psRatio": null,
       "dayChange": -2.15,
       "rangePosition": 0.044,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SKHY": {
       "name": "SK hynix Inc.",
@@ -33450,7 +33478,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -5.77,
       "rangePosition": 0.31,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SSNLF": {
       "name": "SAMSUNG ELECTRONICS CO",
@@ -33461,29 +33489,29 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 1.0,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SAP": {
       "name": "SAP  SE",
       "price": 204.46,
       "forwardPE": 21.51,
-      "trailingPE": 24.96,
+      "trailingPE": 25.46,
       "marketCap": 235988615168,
       "psRatio": null,
       "dayChange": 1.12,
       "rangePosition": 0.536,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "BIDU": {
       "name": "Baidu, Inc.",
       "price": 62.47,
       "forwardPE": 10.87,
       "trailingPE": 19.16,
-      "marketCap": 21241382912,
+      "marketCap": 21236971520,
       "psRatio": null,
       "dayChange": -4.68,
       "rangePosition": 0.022,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "RBLX": {
       "name": "Roblox Corporation",
@@ -33494,7 +33522,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 4.62,
       "rangePosition": 0.391,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "DASH": {
       "name": "DoorDash, Inc.",
@@ -33505,7 +33533,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.8,
       "rangePosition": 0.294,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "U": {
       "name": "Unity Software Inc.",
@@ -33516,18 +33544,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.99,
       "rangePosition": 0.887,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ETN": {
       "name": "Eaton Corporation, PLC",
       "price": 342.78,
-      "forwardPE": 20.78,
+      "forwardPE": 20.79,
       "trailingPE": 34.24,
       "marketCap": 133170028544,
       "psRatio": null,
       "dayChange": -3.72,
       "rangePosition": 0.234,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "CTSH": {
       "name": "Cognizant Technology Solutions ",
@@ -33538,7 +33566,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 2.04,
       "rangePosition": 0.579,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "CDNS": {
       "name": "Cadence Design Systems, Inc.",
@@ -33549,7 +33577,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -4.44,
       "rangePosition": 0.194,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SNPS": {
       "name": "Synopsys, Inc.",
@@ -33560,7 +33588,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -4.58,
       "rangePosition": 0.248,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "RNG": {
       "name": "Ringcentral, Inc.",
@@ -33571,7 +33599,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 1.2,
       "rangePosition": 0.674,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "WDC": {
       "name": "Western Digital Corporation",
@@ -33581,8 +33609,8 @@ const DASHBOARD_DATA = {
       "marketCap": 118151397376,
       "psRatio": null,
       "dayChange": -4.24,
-      "rangePosition": 0.241,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "rangePosition": 0.237,
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "TEAM": {
       "name": "Atlassian Corporation",
@@ -33593,29 +33621,29 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -4.13,
       "rangePosition": 0.462,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ACN": {
       "name": "Accenture plc",
       "price": 256.63,
-      "forwardPE": 16.17,
-      "trailingPE": 17.85,
+      "forwardPE": 16.15,
+      "trailingPE": 18.93,
       "marketCap": 151600955392,
       "psRatio": null,
       "dayChange": 2.78,
       "rangePosition": 0.801,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "UBER": {
       "name": "Uber Technologies, Inc.",
       "price": 64.56,
-      "forwardPE": 14.65,
-      "trailingPE": 37.98,
+      "forwardPE": 14.66,
+      "trailingPE": 38.43,
       "marketCap": 131824934912,
       "psRatio": null,
       "dayChange": -1.19,
       "rangePosition": 0.043,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "HUBS": {
       "name": "HubSpot, Inc.",
@@ -33626,7 +33654,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.43,
       "rangePosition": 0.088,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SHOP": {
       "name": "Shopify Inc.",
@@ -33637,7 +33665,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0.53,
       "rangePosition": 0.549,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "PINS": {
       "name": "Pinterest, Inc.",
@@ -33648,7 +33676,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -3.2,
       "rangePosition": 0.496,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ZD": {
       "name": "Ziff Davis, Inc.",
@@ -33659,7 +33687,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 2.07,
       "rangePosition": 0.787,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AKAM": {
       "name": "Akamai Technologies, Inc.",
@@ -33670,18 +33698,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 7.28,
       "rangePosition": 0.357,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "MDB": {
       "name": "MongoDB, Inc.",
       "price": 260.09,
-      "forwardPE": 31.79,
+      "forwardPE": 31.73,
       "trailingPE": 174.56,
       "marketCap": 20939573248,
       "psRatio": null,
       "dayChange": 0.03,
       "rangePosition": 0.173,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "WDAY": {
       "name": "Workday, Inc.",
@@ -33692,7 +33720,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 1.74,
       "rangePosition": 0.539,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ASAN": {
       "name": "Asana, Inc.",
@@ -33703,7 +33731,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 3.04,
       "rangePosition": 0.38,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ZS": {
       "name": "Zscaler, Inc.",
@@ -33714,18 +33742,18 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.92,
       "rangePosition": 0.935,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "CRWD": {
       "name": "CrowdStrike Holdings, Inc.",
       "price": 267.31,
-      "forwardPE": 161.28,
+      "forwardPE": 161.17,
       "trailingPE": 2227.58,
       "marketCap": 275488768000,
       "psRatio": null,
       "dayChange": -1.59,
       "rangePosition": 0.902,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "SQ": {
       "name": "SQ",
@@ -33736,7 +33764,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 0.5,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "OPRA": {
       "name": "Opera Limited",
@@ -33747,7 +33775,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -3.33,
       "rangePosition": 0.151,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "PCOR": {
       "name": "Procore Technologies, Inc.",
@@ -33758,7 +33786,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -0.44,
       "rangePosition": 0.955,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "EQIX": {
       "name": "Equinix, Inc.",
@@ -33768,8 +33796,8 @@ const DASHBOARD_DATA = {
       "marketCap": 100425629696,
       "psRatio": null,
       "dayChange": -0.23,
-      "rangePosition": 0.717,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "rangePosition": 0.716,
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "CSCO": {
       "name": "Cisco Systems, Inc.",
@@ -33780,7 +33808,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0.37,
       "rangePosition": 0.637,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "AMPL": {
       "name": "Amplitude, Inc.",
@@ -33791,7 +33819,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0.62,
       "rangePosition": 0.97,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "ESTC": {
       "name": "Elastic N.V.",
@@ -33802,7 +33830,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -1.09,
       "rangePosition": 0.576,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "HCP": {
       "name": "HCP",
@@ -33813,7 +33841,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": 0,
       "rangePosition": 0.5,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     },
     "BE": {
       "name": "Bloom Energy Corporation",
@@ -33824,7 +33852,7 @@ const DASHBOARD_DATA = {
       "psRatio": null,
       "dayChange": -5.14,
       "rangePosition": 0.507,
-      "fetchedAt": "2026-12-04 09:18 PM"
+      "fetchedAt": "2026-12-05 09:03 PM"
     }
   },
   "stocks_universe": [
