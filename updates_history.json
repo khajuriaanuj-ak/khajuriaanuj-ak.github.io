@@ -33024,5 +33024,12 @@
     "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
     "provider": "OpenAI",
     "timestamp": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "title": "December 06, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
+    "description": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nYou can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-06T00:00:00-08:00"
   }
 ]
