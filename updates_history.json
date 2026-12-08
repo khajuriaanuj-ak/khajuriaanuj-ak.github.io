@@ -33150,5 +33150,103 @@
     "description": "Organizations want to run real-time analytics on live transactional data without sacrificing consistency...",
     "provider": "Databricks",
     "timestamp": "2026-12-07T14:26:29+00:00"
+  },
+  {
+    "title": "Account Resolution Center is now available in AWS Support",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+    "description": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously,&nbsp;customers with restricted account access completed verification or recovery through separate tools and communications, often contacting...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T23:00:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer supports information extraction for customer emails",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+    "description": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T20:15:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+    "description": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes. \nAmazon RDS Extended Support provi...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T17:00:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+    "description": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-sour...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T17:00:00+00:00"
+  },
+  {
+    "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+    "description": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitati...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+    "description": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T08:00:00+00:00"
+  },
+  {
+    "title": "December 08, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
+    "description": "AlloyDB for PostgreSQL\nFeature\nPrivate Service Connect is\nnow the default private IP connectivity option when you create an\nAlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project.\nPrivate Service Connect lets you con...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-08T00:00:00-08:00"
+  },
+  {
+    "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+    "link": "https://azure.microsoft.com/updates?id=582662",
+    "description": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low l...",
+    "provider": "Azure",
+    "timestamp": "2026-12-08T18:30:10+00:00"
+  },
+  {
+    "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+    "link": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+    "description": "Databricks is opening an office in Abu Dhabi Global Market (ADGM), with a branch...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-08T22:00:00+00:00"
+  },
+  {
+    "title": "SQL: The Supply Chain Scanner Gets a Sequel",
+    "link": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+    "description": "IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-08T20:34:10+00:00"
+  },
+  {
+    "title": "Your Next Growth Channel: Bring Your App to Databricks Marketplace",
+    "link": "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
+    "description": "What if you could put your application in front of&nbsp;more than 70% of the Fortune 500 and a growing ecosystem of 23,...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-08T18:30:00+00:00"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-08T18:00:00+00:00"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-08T08:00:00+00:00"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-08T05:00:00+00:00"
   }
 ]
