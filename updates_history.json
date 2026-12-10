@@ -33248,5 +33248,131 @@
     "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
     "provider": "OpenAI",
     "timestamp": "2026-12-08T05:00:00+00:00"
+  },
+  {
+    "title": "You can now talk with AWS Quick (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+    "description": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview.&nbsp;This update is built for moments when you need answers and typing isn’t practical, like when you’re between meeting...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T18:44:00+00:00"
+  },
+  {
+    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+    "description": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amaz...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T18:06:00+00:00"
+  },
+  {
+    "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+    "description": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&nbsp;If your primary Region becomes unavailable, the provider automati...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+    "description": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+    "description": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+    "description": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+    "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T23:30:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+    "description": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T22:43:00+00:00"
+  },
+  {
+    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+    "description": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, lo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-08T21:40:00+00:00"
+  },
+  {
+    "title": "December 05, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
+    "description": "Gemini Enterprise\nFeature\nGemini Enterprise: Oracle NetSuite data store\nThe Oracle NetSuite data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-05T00:00:00-08:00"
+  },
+  {
+    "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+    "link": "https://azure.microsoft.com/updates?id=582477",
+    "description": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work w...",
+    "provider": "Azure",
+    "timestamp": "2026-12-09T18:13:23+00:00"
+  },
+  {
+    "title": "Running real-time analytics directly on Postgres storage",
+    "link": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+    "description": "We&nbsp;recently announced that Lakehouse//RT can now run analytical queries directly on Lakebase Postgres storage....",
+    "provider": "Databricks",
+    "timestamp": "2026-12-09T23:17:23+00:00"
+  },
+  {
+    "title": "Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse",
+    "link": "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
+    "description": "Picture a typical e-commerce company. The product catalog and order system run on...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-09T21:06:04+00:00"
+  },
+  {
+    "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+    "link": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+    "description": "Unity Gateway Smart Router sets a new Pareto frontier for coding agent quality and cost...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-09T14:46:05+00:00"
+  },
+  {
+    "title": "Spark is now the best engine for batch and real-time processing",
+    "link": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+    "description": "If you run Apache Spark™ and need millisecond latency, the answer had previously...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-09T00:00:00+00:00"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-09T18:00:00+00:00"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-09T16:00:00+00:00"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-09T09:00:00+00:00"
   }
 ]
