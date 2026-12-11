@@ -33374,5 +33374,138 @@
     "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
     "provider": "OpenAI",
     "timestamp": "2026-12-09T09:00:00+00:00"
+  },
+  {
+    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+    "description": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T21:22:00+00:00"
+  },
+  {
+    "title": "AWS Quick is now available in the South America (São Paulo) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+    "description": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected app...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T19:57:00+00:00"
+  },
+  {
+    "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+    "description": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected apps, t...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T19:52:00+00:00"
+  },
+  {
+    "title": "AWS Quick is now available in the Europe (Paris) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+    "description": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected apps, then tur...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T19:46:00+00:00"
+  },
+  {
+    "title": "AWS Advanced Rust Driver Wrapper is generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+    "description": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T19:00:00+00:00"
+  },
+  {
+    "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+    "description": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the r...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T17:07:00+00:00"
+  },
+  {
+    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+    "description": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order conf...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+    "description": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a confi...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T08:00:00+00:00"
+  },
+  {
+    "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+    "description": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. \nYou can create inbound an...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T08:00:00+00:00"
+  },
+  {
+    "title": "December 10, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
+    "description": "AlloyDB for PostgreSQL\nFeature\nYou can estimate the peak memory required to build a Scalable Nearest Neighbors\n(ScaNN) index in AlloyDB for PostgreSQL by running the\ngoogle_vector.estimate_scann_min_build_mem() user-defined function (UDF). The\nUDF re...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-10T00:00:00-08:00"
+  },
+  {
+    "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+    "link": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+    "description": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-10T23:00:00+00:00"
+  },
+  {
+    "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+    "link": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+    "description": "Healthcare and life sciences organizations are accelerating and standardizing their...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-10T22:00:00+00:00"
+  },
+  {
+    "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+    "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+    "description": "We are excited to announce that&nbsp;Genie Code CLI is now generally available. All Databricks...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-10T16:50:00+00:00"
+  },
+  {
+    "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+    "link": "https://www.databricks.com/blog/genie-for-financial-services",
+    "description": "Today we're launching Genie for Financial Services, the first offering in Genie for...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-10T15:00:33+00:00"
+  },
+  {
+    "title": "Surface and govern cloud secrets with Unity Catalog",
+    "link": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+    "description": "Most teams manage secrets across applications and services in a cloud secret manager. Until now...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-10T11:44:31+00:00"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-10T15:00:00+00:00"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-10T14:00:00+00:00"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-10T08:00:00+00:00"
   }
 ]
