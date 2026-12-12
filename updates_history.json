@@ -33507,5 +33507,96 @@
     "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
     "provider": "OpenAI",
     "timestamp": "2026-12-10T08:00:00+00:00"
+  },
+  {
+    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+    "description": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry con...",
+    "provider": "AWS",
+    "timestamp": "2026-12-11T18:54:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "description": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. \nA CDC stream delivers co...",
+    "provider": "AWS",
+    "timestamp": "2026-12-11T16:56:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+    "description": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS da...",
+    "provider": "AWS",
+    "timestamp": "2026-12-11T15:58:00+00:00"
+  },
+  {
+    "title": "Amazon S3 Vectors now supports server access logging",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+    "description": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audi...",
+    "provider": "AWS",
+    "timestamp": "2026-12-11T14:00:00+00:00"
+  },
+  {
+    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+    "description": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and on...",
+    "provider": "AWS",
+    "timestamp": "2026-12-11T08:00:00+00:00"
+  },
+  {
+    "title": "AWS HealthOmics now supports G7 and G7e instances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+    "description": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so you can r...",
+    "provider": "AWS",
+    "timestamp": "2026-12-10T08:00:00+00:00"
+  },
+  {
+    "title": "AWS CloudFormation now supports organization-wide private type sharing",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+    "description": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that let...",
+    "provider": "AWS",
+    "timestamp": "2026-12-09T19:53:00+00:00"
+  },
+  {
+    "title": "December 11, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
+    "description": "Apigee Edge for Public Cloud\nAnnouncement\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud on December 11, 2026.\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud will take place on F...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-11T00:00:00-08:00"
+  },
+  {
+    "title": "How Traackr built AI-native creator marketing on Databricks",
+    "link": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+    "description": "Creator marketing has become one of the most data-intensive channels a brand runs...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-11T21:00:00+00:00"
+  },
+  {
+    "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+    "link": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+    "description": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-11T16:10:00+00:00"
+  },
+  {
+    "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+    "link": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+    "description": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-11T16:00:00+00:00"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-11T19:00:00+00:00"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-11T00:00:00+00:00"
   }
 ]
