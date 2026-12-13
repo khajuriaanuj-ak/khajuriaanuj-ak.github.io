@@ -33598,5 +33598,75 @@
     "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
     "provider": "OpenAI",
     "timestamp": "2026-12-11T00:00:00+00:00"
+  },
+  {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "link": "https://www.anthropic.com/news/risk-report-updates",
+    "description": "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.Today, we’re publishing two updates to that report to reflect how our newest intern...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "description": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "description": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standa...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of...",
+    "link": "https://www.anthropic.com/news/ipo-close",
+    "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their opt...",
+    "provider": "Anthropic",
+    "timestamp": "2026-11-20T00:00:00+00:00"
+  },
+  {
+    "title": "Anthropic prices initial public offering",
+    "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "description": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are...",
+    "provider": "Anthropic",
+    "timestamp": "2026-11-18T00:00:00+00:00"
+  },
+  {
+    "title": "Anthropic launches roadshow for proposed initial public offering",
+    "link": "https://www.anthropic.com/news/roadshow-launch",
+    "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic ...",
+    "provider": "Anthropic",
+    "timestamp": "2026-11-10T00:00:00+00:00"
+  },
+  {
+    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "IntroductionPerformance and efficiencyCodingCybersecurityScience and engineeringSafety and alignmentData privacyAvailabilityNovember 9, 2026Claude Fable 5.2 and Mythos 5.2[1]Introduction[2]Performance and efficiency[3]Science and engineering[4]Safety...",
+    "provider": "Anthropic",
+    "timestamp": "2026-11-09T00:00:00+00:00"
+  },
+  {
+    "title": "AI for Science expands to foundations and research institutions",
+    "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+    "description": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program, which gives free Claude credits to researchers working on high-impact scien...",
+    "provider": "Anthropic",
+    "timestamp": "2026-10-28T00:00:00+00:00"
+  },
+  {
+    "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+    "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+    "description": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. For the first time, the discount ap...",
+    "provider": "Anthropic",
+    "timestamp": "2026-10-27T00:00:00+00:00"
+  },
+  {
+    "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+    "link": "https://www.anthropic.com/news/s1-sec",
+    "description": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.Anthropic intends to list its Class A common stock on the N...",
+    "provider": "Anthropic",
+    "timestamp": "2026-10-26T00:00:00+00:00"
   }
 ]
