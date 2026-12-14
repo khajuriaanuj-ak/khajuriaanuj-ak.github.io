@@ -33668,5 +33668,19 @@
     "description": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.Anthropic intends to list its Class A common stock on the N...",
     "provider": "Anthropic",
     "timestamp": "2026-10-26T00:00:00+00:00"
+  },
+  {
+    "title": "December 13, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
+    "description": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets ...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-13T00:00:00-08:00"
+  },
+  {
+    "title": "Placer.ai goes real-time with Databricks",
+    "link": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+    "description": "Placer.ai helps retailers, commercial real estate firms and local governments understand...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-13T05:19:24+00:00"
   }
 ]
