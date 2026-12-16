@@ -34067,5 +34067,96 @@
     "description": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Am...",
     "provider": "Anthropic",
     "timestamp": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+    "description": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T17:58:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+    "description": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T17:13:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+    "description": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to a...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T17:00:00+00:00"
+  },
+  {
+    "title": "AWS Security Hub now includes core capabilities at no additional charge",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+    "description": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you us...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T14:00:00+00:00"
+  },
+  {
+    "title": "AWS IAM Identity Center now supports multiple external identity providers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+    "description": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own u...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+    "description": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T05:01:00+00:00"
+  },
+  {
+    "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+    "description": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's ide...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T18:52:00+00:00"
+  },
+  {
+    "title": "December 16, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
+    "description": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-16T00:00:00-08:00"
+  },
+  {
+    "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+    "link": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+    "description": "The gap in enterprise AI isn't model intelligence — it's business context. Models...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-16T13:30:12+00:00"
+  },
+  {
+    "title": "Introducing Ontology Manager: The control plane for your enterprise ontology",
+    "link": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+    "description": "The quality of an agent's answers depends on how well it understands your business. To answer accurately...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-16T13:30:07+00:00"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "description": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-16T00:00:00+00:00"
   }
 ]

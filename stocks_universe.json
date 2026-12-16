@@ -638,5 +638,15 @@
     "tailwindScore": 9.5,
     "baseReason": "Proprietary solid oxide fuel cell technology providing high-density, reliable on-site power generation crucial for massive AI constellations and edge data centers bypassing traditional grid bottlenecks.",
     "expertStrategy": "Strong beneficiary of the secular power crunch in data centers, evidenced by massive deployment deals for satellite and next-gen AI constellations like SpaceX's Starmind."
+  },
+  {
+    "name": "Arm Holdings plc",
+    "ticker": "ARM",
+    "category": "infra",
+    "subCategory": "AI Processor Architecture",
+    "moatScore": 9.0,
+    "tailwindScore": 9.5,
+    "baseReason": "Ubiquitous instruction set architecture powering edge AI, robotics, and partnering on the Model Hardware Standard with Anthropic.",
+    "expertStrategy": "Arm represents a stellar licensing-model play on edge AI proliferation and power-efficient model execution, capturing royalty streams across diverse compute platforms from sensors to advanced robotics."
   }
 ]
