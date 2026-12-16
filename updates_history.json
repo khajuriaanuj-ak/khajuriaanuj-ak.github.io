@@ -33864,5 +33864,208 @@
     "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
     "provider": "OpenAI",
     "timestamp": "2026-12-14T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+    "description": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, v...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T19:16:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+    "description": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, re...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T19:04:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+    "description": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T18:00:00+00:00"
+  },
+  {
+    "title": "AWS Deadline Cloud now supports multi-region fleets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+    "description": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animati...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T17:00:00+00:00"
+  },
+  {
+    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+    "description": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budget...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T14:37:00+00:00"
+  },
+  {
+    "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+    "description": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+    "description": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India,...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+    "description": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a ce...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+    "description": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Service Availability Updates",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+    "description": "We're announcing availability changes to the following AWS services and features.\nServices and features entering Sunset\nThe following services and features are entering sunset, and we are announcing the date upon which we will end operations and supp...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+    "description": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use supported commercial AWS Region pairs, while AWS G...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+    "description": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency requirements, using the same AWS ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+    "description": "Amazon Elastic Kubernetes Service (Amazon EKS) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or automatically upgrades its Kubernetes version. Thes...",
+    "provider": "AWS",
+    "timestamp": "2026-12-14T22:30:00+00:00"
+  },
+  {
+    "title": "Amazon EKS Auto Mode now supports custom CoreDNS configuration",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/",
+    "description": "Amazon EKS Auto Mode now supports custom CoreDNS configuration, giving customers control over how cluster DNS resolves names for their applications. Customers can provide their own Corefile in a ConfigMap and reference it from a NodeClass, and EKS Au...",
+    "provider": "AWS",
+    "timestamp": "2026-12-14T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports multi-Region clusters in two additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-two-regions/",
+    "description": "Amazon Aurora DSQL&nbsp;now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers...",
+    "provider": "AWS",
+    "timestamp": "2026-12-14T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Marketplace launches Buyer Eligibility Level events for SaaS sellers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-buyer-eligibility-events/",
+    "description": "AWS Marketplace now sends Buyer Eligibility Level events through Amazon EventBridge to software as a service (SaaS) sellers. When sellers have a better understanding of their customers, they can better protect against bad actors, mitigate transaction...",
+    "provider": "AWS",
+    "timestamp": "2026-12-07T08:00:00+00:00"
+  },
+  {
+    "title": "December 15, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
+    "description": "Apigee API hub\nFeature\nSemantic cache and Model Armor metrics on the AI performance dashboard\nAdded semantic cache and Model Armor metrics to the AI performance dashboard in Insights:\n\nCache hit rate and Semantic cache effectiveness report how often ...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-15T00:00:00-08:00"
+  },
+  {
+    "title": "December 12, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
+    "description": "Security Command Center\nChange\nSecurity Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more info...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-12T00:00:00-08:00"
+  },
+  {
+    "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+    "link": "https://azure.microsoft.com/updates?id=583252",
+    "description": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn\nmore.",
+    "provider": "Azure",
+    "timestamp": "2026-12-15T19:03:39+00:00"
+  },
+  {
+    "title": "Building Databricks’ cross-cloud billing and rating engine",
+    "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+    "description": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-16T04:00:00+00:00"
+  },
+  {
+    "title": "How EOS built an AI agent for field service",
+    "link": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+    "description": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-15T20:00:00+00:00"
+  },
+  {
+    "title": "Building self-improving agents with Issue Detection powered by MLflow",
+    "link": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+    "description": "Building self-improving agents starts with automating how you detect and learn from failures...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-15T15:00:00+00:00"
+  },
+  {
+    "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+    "link": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+    "description": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-15T13:20:00+00:00"
+  },
+  {
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-15T18:00:00+00:00"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-15T18:00:00+00:00"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-15T06:00:00+00:00"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-15T08:00:00+00:00"
+  },
+  {
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "description": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this ...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "description": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Am...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-15T00:00:00+00:00"
   }
 ]
