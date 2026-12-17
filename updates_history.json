@@ -34158,5 +34158,103 @@
     "description": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows...",
     "provider": "Anthropic",
     "timestamp": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+    "description": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T16:00:00+00:00"
+  },
+  {
+    "title": "Amazon SES now helps identify auto-replies in event notifications",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "description": "Amazon Simple Email Service (SES) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whethe...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "description": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previou...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T23:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+    "description": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sap...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T22:00:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports savepoints",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+    "description": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. \nA savepoint mark...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T21:55:00+00:00"
+  },
+  {
+    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
+    "description": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T17:15:00+00:00"
+  },
+  {
+    "title": "Amazon ElastiCache now supports Valkey 9.2",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+    "description": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy w...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T17:00:00+00:00"
+  },
+  {
+    "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+    "description": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, s...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T15:00:00+00:00"
+  },
+  {
+    "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+    "link": "https://azure.microsoft.com/updates?id=571509",
+    "description": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes with...",
+    "provider": "Azure",
+    "timestamp": "2026-12-17T16:34:18+00:00"
+  },
+  {
+    "title": "How Databricks runs 700+ software factories on Omnigent",
+    "link": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "description": "A prompt gets a task done once. An automation gets that task done every time an event...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T06:25:14+00:00"
+  },
+  {
+    "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+    "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+    "description": "The cost of a stale audienceIn many teams, engagement data reaches the lakehouse...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-16T22:28:20+00:00"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "title": "Introducing Claude Conjectures",
+    "link": "https://www.anthropic.com/conjectures",
+    "description": "Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-17T00:00:00+00:00"
   }
 ]
