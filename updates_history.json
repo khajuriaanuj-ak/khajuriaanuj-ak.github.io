@@ -34256,5 +34256,271 @@
     "description": "Claude ConjecturesOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open...",
     "provider": "Anthropic",
     "timestamp": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "description": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T16:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+    "description": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and in...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T04:15:00+00:00"
+  },
+  {
+    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+    "description": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T22:56:00+00:00"
+  },
+  {
+    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+    "description": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T21:10:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+    "description": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside tran...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T18:00:00+00:00"
+  },
+  {
+    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+    "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan you...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T18:00:00+00:00"
+  },
+  {
+    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+    "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion help...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T18:00:00+00:00"
+  },
+  {
+    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+    "description": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the detail...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+    "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+    "description": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Manage...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T17:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+    "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs,...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T16:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+    "description": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:09:00+00:00"
+  },
+  {
+    "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+    "description": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Tur...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+    "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (A...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Deadline Cloud now supports ComfyUI",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+    "description": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animati...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+    "description": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reser...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+    "description": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same pl...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+    "description": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps yo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+    "description": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule.\nA custom frequency gives sellers more control over thei...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+    "description": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, Scop...",
+    "provider": "AWS",
+    "timestamp": "2026-12-17T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
+    "description": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-managed on AWS, or other cloud pro...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T16:00:00+00:00"
+  },
+  {
+    "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
+    "description": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a manag...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T08:00:00+00:00"
+  },
+  {
+    "title": "December 18, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
+    "description": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choo...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-18T00:00:00-08:00"
+  },
+  {
+    "title": "December 17, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+    "description": "Agent Assist\nFeature\nAgent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment analysis on live customer conversations with low laten...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-17T00:00:00-08:00"
+  },
+  {
+    "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+    "link": "https://azure.microsoft.com/updates?id=583641",
+    "description": "Announcing the GA of 'Service Tags as inbound rules'\nsupport for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in\nAzure network security perimeter is now generally available. This ...",
+    "provider": "Azure",
+    "timestamp": "2026-12-17T19:46:21+00:00"
+  },
+  {
+    "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+    "link": "https://azure.microsoft.com/updates?id=583435",
+    "description": "A new agent skill for GitHub Copilot, Claude Code, Codex,\nand Cursor migrates .NET applications from System.Data.SqlClient to\nMicrosoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions.\nIt builds a baseline, maps release-note chang...",
+    "provider": "Azure",
+    "timestamp": "2026-12-17T18:17:28+00:00"
+  },
+  {
+    "title": "Using Lakebase to make Lakebase more reliable",
+    "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+    "description": "Increasingly, code is written by factories of agents that run autonomously. When...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-18T14:21:30+00:00"
+  },
+  {
+    "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+    "link": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+    "description": "We're excited to announce the general availability of Search Optimization. It speeds...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-18T05:30:30+00:00"
+  },
+  {
+    "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+    "link": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+    "description": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-18T03:17:27+00:00"
+  },
+  {
+    "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+    "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+    "description": "In Lakebase Postgres,&nbsp;high availability starts in storage. Every commit is written...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T22:04:44+00:00"
+  },
+  {
+    "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+    "link": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+    "description": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T20:00:00+00:00"
+  },
+  {
+    "title": "Context is an enterprise-wide project, not a departmental one",
+    "link": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+    "description": "At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T19:00:00+00:00"
+  },
+  {
+    "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+    "link": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+    "description": "Databricks operates thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T18:30:00+00:00"
+  },
+  {
+    "title": "AI for investment research, built on your own data",
+    "link": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+    "description": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T18:10:00+00:00"
+  },
+  {
+    "title": "The Most Underestimated Dataset In Your Data Estate",
+    "link": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+    "description": "A support agent that handles a million conversations a month leaves behind about 1 TB of trace data, roughly 1...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-17T18:00:00+00:00"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "title": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T00:00:00+00:00"
   }
 ]
