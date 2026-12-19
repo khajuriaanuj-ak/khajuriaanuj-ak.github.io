@@ -34522,5 +34522,117 @@
     "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "provider": "OpenAI",
     "timestamp": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+    "description": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. \nVersion 1.25....",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T22:43:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+    "description": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. \n...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T19:32:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+    "description": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. \nYou can run a trigger before or after the operation, once for each modified row or once for each ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T19:23:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics pe...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T18:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 G7 instances now available in additional Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T18:00:00+00:00"
+  },
+  {
+    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+    "description": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T17:15:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+    "description": "Amazon Relational Database Service (Amazon RDS) for Db2&nbsp;now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and&nbsp;later.​ \n​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T08:08:00+00:00"
+  },
+  {
+    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+    "description": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. \nPreviously, verifying a sending doma...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+    "description": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+    "description": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 pe...",
+    "provider": "AWS",
+    "timestamp": "2026-12-18T08:00:00+00:00"
+  },
+  {
+    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+    "link": "https://azure.microsoft.com/updates?id=583590",
+    "description": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers...",
+    "provider": "Azure",
+    "timestamp": "2026-12-18T18:22:05+00:00"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T11:30:00+00:00"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "description": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer OverviewWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large languag...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-18T00:00:00+00:00"
   }
 ]
