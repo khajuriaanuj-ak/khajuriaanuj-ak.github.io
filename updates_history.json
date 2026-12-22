@@ -34788,5 +34788,82 @@
     "description": "Claude Opus 5.6 and Claude Sonnet 5.6Skip introScroll down01Introduction02Benchmarks03Working with the models04Safety05AvailabilityPublishedDec 21, 2026CategoryAnnouncementsTopicsClaude OpusClaude SonnetWe’re launching Opus 5.6 and Sonnet 5.6: two mu...",
     "provider": "Anthropic",
     "timestamp": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon VPC now supports custom rule limits for individual security groups",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+    "description": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. \nA security group acts as a virtual...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T23:31:00+00:00"
+  },
+  {
+    "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+    "description": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T23:12:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+    "description": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T20:13:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+    "description": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T18:30:00+00:00"
+  },
+  {
+    "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+    "description": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecuri...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T16:00:00+00:00"
+  },
+  {
+    "title": "December 22, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
+    "description": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\n\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training conf...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-22T00:00:00-08:00"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-22T19:00:00+00:00"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "title": "Piloting a speed limit on AI self-improvement",
+    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "description": "IntroductionOn November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabiliti...",
+    "provider": "Anthropic",
+    "timestamp": "2026-12-21T00:00:00+00:00"
   }
 ]
