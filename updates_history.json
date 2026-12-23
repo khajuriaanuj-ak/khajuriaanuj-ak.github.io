@@ -34865,5 +34865,96 @@
     "description": "IntroductionOn November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabiliti...",
     "provider": "Anthropic",
     "timestamp": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+    "description": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor vers...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T17:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 M9g instances are now available in additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+    "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best pri...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T16:36:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 C9g instances are now available in additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+    "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T16:26:00+00:00"
+  },
+  {
+    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+    "description": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), A...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T08:00:06+00:00"
+  },
+  {
+    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+    "description": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). \nWith d...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T20:00:00+00:00"
+  },
+  {
+    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+    "description": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now ac...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T18:24:00+00:00"
+  },
+  {
+    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+    "description": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. \nAmazon RDS Extended Support provides up to three additional years of fixes f...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T17:00:00+00:00"
+  },
+  {
+    "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+    "description": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR ...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T08:30:00+00:00"
+  },
+  {
+    "title": "AWS Organizations now protects primary email with multi-party approval",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+    "description": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could ch...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T08:00:00+00:00"
+  },
+  {
+    "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+    "description": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).  Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facin...",
+    "provider": "AWS",
+    "timestamp": "2026-12-21T23:00:00+00:00"
+  },
+  {
+    "title": "December 23, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
+    "description": "Cloud Data Fusion\nFeature\nCloud Data Fusion version 6.11.2 is generally available\n(GA) and fixes\ncritical security vulnerabilities. For upgrade instructions, see\nManage version upgrades for instances and pipelines\nand Available upgrades.\nWarning: Bef...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-23T00:00:00-08:00"
+  },
+  {
+    "title": "Mind the gap between rocket ships and reality",
+    "link": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+    "description": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-23T16:00:00+00:00"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-23T00:00:00+00:00"
   }
 ]
