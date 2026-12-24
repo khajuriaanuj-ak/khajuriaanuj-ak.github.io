@@ -34956,5 +34956,89 @@
     "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
     "provider": "OpenAI",
     "timestamp": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+    "description": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% high...",
+    "provider": "AWS",
+    "timestamp": "2026-12-24T18:09:00+00:00"
+  },
+  {
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "description": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to t...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T22:23:00+00:00"
+  },
+  {
+    "title": "New AWS experience now places builders in four additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+    "description": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Re...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T18:11:00+00:00"
+  },
+  {
+    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+    "description": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financia...",
+    "provider": "AWS",
+    "timestamp": "2026-12-23T16:00:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performan...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T15:50:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 M8gd instances are now available in additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processo...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T15:47:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances, powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best pr...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T15:40:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+    "description": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generati...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T15:37:00+00:00"
+  },
+  {
+    "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+    "description": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better p...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T15:34:00+00:00"
+  },
+  {
+    "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+    "description": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic...",
+    "provider": "AWS",
+    "timestamp": "2026-12-22T08:00:00+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now supports voicemail for contact center agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
+    "description": "Amazon Connect Customer now offers voicemail functionality, allowing callers to leave messages for agents when they are unavailable. This feature ensures customer inquiries are captured even when agents cannot immediately respond, improving service l...",
+    "provider": "AWS",
+    "timestamp": "2026-12-16T08:00:00+00:00"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "provider": "OpenAI",
+    "timestamp": "2026-12-23T00:00:00+00:00"
   }
 ]
