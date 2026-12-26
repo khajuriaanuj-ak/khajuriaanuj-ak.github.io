@@ -35047,5 +35047,12 @@
     "description": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+G...",
     "provider": "AWS",
     "timestamp": "2026-12-24T08:30:00+00:00"
+  },
+  {
+    "title": "December 24, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_24_2026",
+    "description": "Managed Service for Apache Spark\nAnnouncement\nNew Managed Service for Apache Spark (formerly Dataproc on Compute Engine) subminor cluster image versions:\n\n2.3.43-debian12, 2.3.43-ml-ubuntu22, 2.3.43-rocky9, 2.3.43-ubuntu22, 2.3.43-ubuntu22-arm\n3.0.9-...",
+    "provider": "Google Cloud",
+    "timestamp": "2026-12-24T00:00:00-08:00"
   }
 ]
