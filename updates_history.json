@@ -35089,5 +35089,26 @@
     "description": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale re...",
     "provider": "Azure",
     "timestamp": "2026-12-28T16:59:02+00:00"
+  },
+  {
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "description": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW a...",
+    "provider": "AWS",
+    "timestamp": "2026-12-29T18:00:00+00:00"
+  },
+  {
+    "title": "How a global trading firm runs real-time dashboards on 100x more data",
+    "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+    "description": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-29T14:33:44+00:00"
+  },
+  {
+    "title": "Deconstructing Lakebase",
+    "link": "https://www.databricks.com/blog/deconstructing-lakebase",
+    "description": "This post is adapted from this&nbsp;talk at PGConf.EU 2026.&nbsp;Databricks Lakebase is a fully...",
+    "provider": "Databricks",
+    "timestamp": "2026-12-28T23:23:59+00:00"
   }
 ]
