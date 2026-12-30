@@ -648,5 +648,15 @@
     "tailwindScore": 9.5,
     "baseReason": "Ubiquitous instruction set architecture powering edge AI, robotics, and partnering on the Model Hardware Standard with Anthropic.",
     "expertStrategy": "Arm represents a stellar licensing-model play on edge AI proliferation and power-efficient model execution, capturing royalty streams across diverse compute platforms from sensors to advanced robotics."
+  },
+  {
+    "name": "XPeng Inc.",
+    "ticker": "XPEV",
+    "category": "direct",
+    "subCategory": "Humanoid Robotics & AI Mobility",
+    "moatScore": 6.5,
+    "tailwindScore": 8.0,
+    "baseReason": "XPeng is advancing rapidly in AI-driven physical automation, targeting high-margin humanoid robotics that leverage its core autonomous driving software and computing stacks.",
+    "expertStrategy": "As physical AI and humanoid robotics transition from R&D to commercial profitability—projected by management within a few years—XPEV offers a high-beta growth angle into applied consumer and industrial robotics independent of standard auto margins."
   }
 ]
