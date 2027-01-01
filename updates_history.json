@@ -35152,5 +35152,12 @@
     "description": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required skill, helping to red...",
     "provider": "AWS",
     "timestamp": "2026-12-31T19:46:00+00:00"
+  },
+  {
+    "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+    "description": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use c...",
+    "provider": "AWS",
+    "timestamp": "2026-12-30T20:33:00+00:00"
   }
 ]
